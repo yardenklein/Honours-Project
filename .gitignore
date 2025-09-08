@@ -16,3 +16,7 @@ __pycache__/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Large policy weight files
+
+slm2_policy_weights*.pth
