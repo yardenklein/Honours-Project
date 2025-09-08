@@ -1,0 +1,2 @@
+Epoch 1: train acc=0.307, test acc=0.340
+Epoch 2: train acc=0.317, test acc=0.320
